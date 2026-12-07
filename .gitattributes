@@ -1,2 +1,10 @@
-* linguist-detectable=false
-*.dart linguist-detectable=true
+CMakeLists.txt linguist-vendored
+*.cmake linguist-vendored
+*.cpp linguist-vendored
+*.h linguist-vendored
+*.cc linguist-vendored
+*.rc linguist-vendored
+*.html linguist-vendored
+*.swift linguist-vendored
+*.kt linguist-vendored
+*.rb linguist-vendored
