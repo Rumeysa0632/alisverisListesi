@@ -1,8 +1,2 @@
-*.cpp linguist-vendored
-*.h linguist-vendored
-*.cc linguist-vendored
-*.rc linguist-vendored
-*.cmake linguist-vendored
-*.html linguist-vendored
-*.swift linguist-vendored
-*.kt linguist-vendored
+* linguist-detectable=false
+*.dart linguist-detectable=true
